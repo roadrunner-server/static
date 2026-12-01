@@ -5,7 +5,7 @@ go 1.27
 toolchain go1.27.4
 
 require (
-	github.com/roadrunner-server/config/v6 v6.0.0
+	github.com/roadrunner-server/config/v6 v6.0.1
 	github.com/roadrunner-server/static/v6 v6.0.0
 	github.com/stretchr/testify v1.12.1
 )
